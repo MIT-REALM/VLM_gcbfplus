@@ -1,5 +1,0 @@
-GPT model, Mean init distance, num_incontext, num_runtime_incontext, num_agents, num_obstacles, finish_count, Num LLM calls, Distance traveled, Time taken, Tokens sent, Tokens received, Mean final distance 
-Fixed leader, 0.53, 0, 0, 5, 0, 5, 0, 0.40, 33, 0, 0, 0.13, 1.00, 0.39, 1, 0, 0.00 
-Fixed leader, 0.53, 0, 0, 5, 0, 5, 0, 0.40, 33, 0, 0, 0.13, 1.00, 0.39, 1, 0, 0.00 
-GPT4o-VLM, 0.53, 0, 0, 5, 0, 5, 0, 0.40, 33, 0, 0, 0.13, 1.00, 0.39, 1, 0, 0.00 
-GPT4o-VLM, 0.53, 0, 0, 5, 0, 5, 0, 0.40, 33, 0, 0, 0.13, 1.00, 0.39, 1, 0, 0.00 
