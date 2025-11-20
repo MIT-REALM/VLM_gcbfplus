@@ -1,0 +1,25 @@
+2025-10-21 19:56:04,185 INFO    MainThread:11684 [wandb_setup.py:_flush():81] Current SDK version is 0.22.2
+2025-10-21 19:56:04,185 INFO    MainThread:11684 [wandb_setup.py:_flush():81] Configure stats pid to 11684
+2025-10-21 19:56:04,185 INFO    MainThread:11684 [wandb_setup.py:_flush():81] Loading settings from /home/devika/.config/wandb/settings
+2025-10-21 19:56:04,185 INFO    MainThread:11684 [wandb_setup.py:_flush():81] Loading settings from /home/devika/Desktop/Prompt_Integration/GCBF_LLM_waypoint/wandb/settings
+2025-10-21 19:56:04,185 INFO    MainThread:11684 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2025-10-21 19:56:04,185 INFO    MainThread:11684 [wandb_init.py:setup_run_log_directory():705] Logging user logs to ./logs/SingleIntegrator/gcbf+/seed0_20251021195454/wandb/offline-run-20251021_195604-6qhjjhol/logs/debug.log
+2025-10-21 19:56:04,185 INFO    MainThread:11684 [wandb_init.py:setup_run_log_directory():706] Logging internal logs to ./logs/SingleIntegrator/gcbf+/seed0_20251021195454/wandb/offline-run-20251021_195604-6qhjjhol/logs/debug-internal.log
+2025-10-21 19:56:04,186 INFO    MainThread:11684 [wandb_init.py:init():832] calling init triggers
+2025-10-21 19:56:04,186 INFO    MainThread:11684 [wandb_init.py:init():837] wandb.init called with sweep_config: {}
+config: {'_wandb': {}}
+2025-10-21 19:56:04,186 INFO    MainThread:11684 [wandb_init.py:init():880] starting backend
+2025-10-21 19:56:04,395 INFO    MainThread:11684 [wandb_init.py:init():883] sending inform_init request
+2025-10-21 19:56:04,402 INFO    MainThread:11684 [wandb_init.py:init():891] backend started and connected
+2025-10-21 19:56:04,404 INFO    MainThread:11684 [wandb_init.py:init():961] updated telemetry
+2025-10-21 19:56:04,409 INFO    MainThread:11684 [wandb_init.py:init():985] communicating run to backend with 90.0 second timeout
+2025-10-21 19:56:04,542 INFO    MainThread:11684 [wandb_init.py:init():1036] starting run threads in backend
+2025-10-21 19:56:04,618 INFO    MainThread:11684 [wandb_run.py:_console_start():2509] atexit reg
+2025-10-21 19:56:04,618 INFO    MainThread:11684 [wandb_run.py:_redirect():2357] redirect: wrap_raw
+2025-10-21 19:56:04,618 INFO    MainThread:11684 [wandb_run.py:_redirect():2426] Wrapping output streams.
+2025-10-21 19:56:04,618 INFO    MainThread:11684 [wandb_run.py:_redirect():2449] Redirects installed.
+2025-10-21 19:56:04,619 INFO    MainThread:11684 [wandb_init.py:init():1076] run started, returning control to user process
+2025-10-21 19:56:04,635 INFO    MainThread:11684 [wandb_run.py:_config_callback():1392] config_cb None None {'num_agents': 3, 'algo': 'gcbf+', 'env': 'SingleIntegrator', 'seed': 0, 'steps': 400, 'name': 'si_tiny_smoke', 'debug': False, 'obs': None, 'n_rays': 16, 'area_size': 8.0, 'gnn_layers': 1, 'alpha': 1.0, 'horizon': 16, 'lr_actor': 3e-05, 'lr_cbf': 3e-05, 'loss_action_coef': 0.0001, 'loss_unsafe_coef': 1.0, 'loss_safe_coef': 1.0, 'loss_h_dot_coef': 0.01, 'buffer_size': 64, 'n_env_train': 4, 'n_env_test': 8, 'log_dir': './logs', 'eval_interval': 1, 'eval_epi': 1, 'save_interval': 100, 'use_connect': False, 'reconfig_connect': False, 'use_leader': False, 'dim_factor': 2}
+2025-10-21 19:56:04,636 INFO    MainThread:11684 [wandb_run.py:_config_callback():1392] config_cb None None {'batch_size': 256, 'lr_actor': 3e-05, 'lr_cbf': 3e-05, 'alpha': 1.0, 'eps': 0.02, 'inner_epoch': 8, 'loss_action_coef': 0.0001, 'loss_unsafe_coef': 1.0, 'loss_safe_coef': 1.0, 'loss_h_dot_coef': 0.01, 'gnn_layers': 1, 'seed': 0, 'max_grad_norm': 2.0, 'horizon': 16}
+2025-10-21 19:58:07,962 INFO    wandb-AsyncioManager-main:11684 [service_client.py:_forward_responses():80] Reached EOF.
+2025-10-21 19:58:07,962 INFO    wandb-AsyncioManager-main:11684 [mailbox.py:close():137] Closing mailbox, abandoning 0 handles.
